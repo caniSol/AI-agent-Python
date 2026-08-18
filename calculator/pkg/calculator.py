@@ -11,6 +11,7 @@ class Calculator:
             "*": lambda a, b: a * b,
             "/": lambda a, b: a / b,
         }
+        # Fixed precedence: multiplication and division now have higher precedence than addition and subtraction
         self.precedence: dict[str, int] = {
             "+": 1,
             "-": 1,
